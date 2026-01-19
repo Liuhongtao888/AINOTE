@@ -1,43 +1,44 @@
 {
-    "name":  "chinese-ecological-aesthetics-corpus",
-    "version":  "1.0.0",
-    "description":  "中国生态美学国际传播语料库前端应用",
-    "private":  true,
-    "dependencies":  {
-                         "@ant-design/icons":  "^5.2.0",
-                         "antd":  "^5.12.0",
-                         "axios":  "^1.6.0",
-                         "react":  "^18.2.0",
-                         "react-dom":  "^18.2.0",
-                         "react-router-dom":  "^6.20.0"
-                     },
-    "devDependencies":  {
-                            "@types/react":  "^18.2.0",
-                            "@types/react-dom":  "^18.2.0",
-                            "@vitejs/plugin-react":  "^4.2.0",
-                            "gh-pages":  "^6.3.0",
-                            "vite":  "^5.0.0"
-                        },
-    "scripts":  {
-                    "dev":  "vite",
-                    "build":  "vite build",
-                    "preview":  "vite preview"
-                },
-    "eslintConfig":  {
-                         "extends":  [
-                                         "react-app"
-                                     ]
-                     },
-    "browserslist":  {
-                         "production":  [
-                                            "\u003e0.2%",
-                                            "not dead",
-                                            "not op_mini all"
-                                        ],
-                         "development":  [
-                                             "last 1 chrome version",
-                                             "last 1 firefox version",
-                                             "last 1 safari version"
-                                         ]
-                     }
+    "name": "chinese-ecological-aesthetics-corpus",
+    "version": "1.0.0",
+    "description": "中国生态美学国际传播语料库前端应用",
+    "private": true,
+    "dependencies": {
+        "@ant-design/icons": "^5.2.0",
+        "antd": "^5.12.0",
+        "axios": "^1.6.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-router-dom": "^6.20.0"
+    },
+    "devDependencies": {
+        "@types/react": "^18.2.0",
+        "@types/react-dom": "^18.2.0",
+        "@vitejs/plugin-react": "^4.2.0",
+        "gh-pages": "^6.3.0",
+        "vite": "^5.0.0"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "deploy": "gh-pages -d dist"
+    },
+    "eslintConfig": {
+        "extends": [
+            "react-app"
+        ]
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    }
 }
